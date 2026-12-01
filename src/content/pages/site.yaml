@@ -1,0 +1,7 @@
+# Facts used in several places (contact buttons, footer, structured data).
+name: Devguy
+jobTitle: Trust engineer
+email: devguy@duck.com
+github: https://github.com/oreillyross
+githubLabel: github.com/oreillyross
+footNote: "Haagsoft · Ross O'Reilly. Built semantic-first, animated after."

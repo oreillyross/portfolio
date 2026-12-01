@@ -1,8 +1,10 @@
 import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
-import { projects } from './data/projects';
+import { getProjects, getSite } from './utils/content';
 
-const EMAIL = 'devguy@duck.com';
-const GITHUB = 'https://github.com/oreillyross';
+const site = await getSite();
+const projects = await getProjects();
+const EMAIL = site.email;
+const GITHUB = site.github;
 
 export const headerData = {
   links: [
@@ -46,7 +48,7 @@ export const footerData = {
       title: 'Contact',
       links: [
         { text: EMAIL, href: `mailto:${EMAIL}` },
-        { text: 'github.com/oreillyross', href: GITHUB },
+        { text: site.githubLabel, href: GITHUB },
       ],
     },
   ],
@@ -56,5 +58,5 @@ export const footerData = {
     { ariaLabel: 'GitHub', icon: 'tabler:brand-github', href: GITHUB },
     { ariaLabel: 'RSS', icon: 'tabler:rss', href: getAsset('/rss.xml') },
   ],
-  footNote: `© ${new Date().getFullYear()} Haagsoft · Ross O'Reilly. Built semantic-first, animated after.`,
+  footNote: `© ${new Date().getFullYear()} ${site.footNote}`,
 };

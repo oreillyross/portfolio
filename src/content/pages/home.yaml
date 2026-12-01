@@ -1,0 +1,138 @@
+# Home page copy. Inline markup: **bold**, ==accent colour==, [text](/link).
+title: Haagsoft — Trust engineering for agentic AI, in TypeScript
+
+hero:
+  eyebrow: Trust engineer · The Hague, NL
+  availability: Available for one new build
+  headline:
+    - AI writes
+    - the code. I
+    - ==engineer trust.==
+  intro: >-
+    I'm **Devguy**, a trust engineer. Haagsoft is my one-person studio. Writing code is no longer the hard part;
+    knowing it's right is. I build agentic AI products in type-safe TypeScript with a written goal, evals that measure
+    it and a harness that keeps every run pointed at it.
+  primaryCta: { text: See the work, href: '#work' }
+  secondaryCta: { text: "Let's talk", href: '#contact' }
+
+marquee:
+  - Trust engineering
+  - Evaluation is the bottleneck
+  - Agentic reliability
+  - North star first
+  - Spec → eval → ship
+  - Evals before vibes
+  - Harness engineering
+  - Human in the loop
+  - Type-safe TypeScript
+
+trust:
+  label: Why trust engineering
+  statement: AI shifts the core skill of software development from writing code to ==engineering trust.==
+  lead: >-
+    Do the arithmetic of code review. A careful reviewer can examine about 400 lines an hour before quality slips. That
+    number hasn't changed. What changed is how much arrives.
+  reviewCapacity: 'Review capacity: 400 lines an hour'
+  # The last card is highlighted.
+  bottleneck:
+    - label: Before AI
+      written: '200'
+      writtenUnit: lines a day, per developer
+      note: One reviewer covers several developers and still has time for their own work.
+    - label: With AI
+      written: '1,600'
+      writtenUnit: lines a day, per developer
+      note: The same reviewer now falls behind a single developer. Generation outran evaluation.
+  closing: >-
+    The bottleneck moved from generation to evaluation. You can't fix that by reading faster, so I engineer the trust
+    instead: specs that say what good looks like, evals that check it on every run, and a harness that stops bad output
+    before a human ever has to read it.
+
+northStar:
+  label: The north star
+  statement: >-
+    An agent without a north star is just a fast way to be wrong. Agentic reliability starts by writing down what
+    ==good== looks like, then building everything else to point at it.
+  steps:
+    - title: Define it
+      text: One written sentence of what good looks like, plus constraints and a definition of done, in a spec the agent reads on every run. If I can’t write it down, the agent can’t follow it.
+    - title: Measure it
+      text: 'Evals grade each run against the north star: fixed datasets, scored outputs, regressions caught before users see them. A prompt or model change becomes a measured decision.'
+    - title: Hold it
+      text: 'The harness keeps the agent on course: typed tool contracts, bounded loops, guardrails, retries, tracing and a human checkpoint wherever a wrong move is expensive.'
+
+loop:
+  label: The loop
+  heading: AI makes the first draft fast. Trust is the rest.
+  lead: >-
+    Getting an agent to look right is easy. Getting it to be right on the hundredth run is engineering. Every build goes
+    round the same loop, and nothing ships past a step it hasn't passed.
+  steps:
+    - step: Spec
+      text: Goal, constraints, definition of done. Short, written, versioned with the code.
+    - step: Context
+      text: 'Only what the agent needs: the right files, tools and examples, nothing that distracts it.'
+    - step: Build
+      text: Small slices the agent can finish and I can read in one sitting.
+    - step: Verify
+      text: Tests where state changes, evals where the model decides. Output is a claim until checked.
+    - step: Review
+      text: I read every diff. Autonomy is earned by eval scores, not granted by optimism.
+
+studio:
+  label: How I work
+  heading: Five rules that decide every trade-off.
+  principles:
+    - title: North star before code
+      text: Every build starts with what good looks like, written down. The spec, the evals and the harness all point at it, so the agent has something to follow and I have something to measure against.
+    - title: Verify, don’t trust
+      text: 'Generating code and behaviour is cheap now; checking it is the real work. I design for review: small diffs, typed boundaries, tests on state changes and evals on anything the model decides, so a human only reads what the machines couldn’t settle.'
+    - title: Constrain the agent
+      text: Least-privilege tools, schemas the model can’t wriggle out of, bounded loops and explicit stop conditions. Reliability comes from the boundaries, not from a cleverer prompt.
+    - title: Keep a human where wrong is expensive
+      text: 'Irreversible or costly actions get an approval step. As an agent’s eval scores hold up over time, the leash gets longer; never before.'
+    - title: Ship small, stay swappable
+      text: Spec-driven slices, semantic HTML first, one language full-stack. Every provider is a rental, so Railway, Fly.io, Vercel, Vultr or Hetzner is chosen because the exit is cheap.
+
+work:
+  label: Active builds
+  heading: Proof, in public.
+  lead: >-
+    Each build is a testbed for the loop above. Live apps open on their own haagsoft.xyz subdomain; the rest is built
+    in the open.
+
+stack:
+  label: Stack
+  heading: Type-safe from database to tool schema.
+  items:
+    - dt: Frontend
+      dd: React + Vite · Astro · TypeScript · shadcn/ui · Tailwind · Vue for ML dashboards
+    - dt: Backend
+      dd: Express · tRPC · PostgreSQL via Drizzle ORM · Go for glue services
+    - dt: AI & agentic
+      dd: Claude API (vision + text) · LangChain · type-safe tool schemas · RAG pipelines · vector databases
+    - dt: Reliability
+      dd: Trust engineering · north-star specs · evals and graded datasets · tracing · harness engineering · guardrails, retries and human checkpoints
+    - dt: ML & data
+      dd: Python · scikit-learn · pandas · numpy
+    - dt: Infra & delivery
+      dd: Docker · Kubernetes · GitHub Actions · Terraform
+    - dt: Hosting
+      dd: Vercel · Railway · Fly.io · Vultr · Hetzner storage
+
+human:
+  label: Human in the loop
+  quote: >-
+    Claude is a collaborator, not autocomplete. It drafts fast; I stay accountable. Every output is a pull request from a
+    quick, confident junior: read it, run it, test it, then merge it.
+  reading: Reading AINews (Latent Space), The Neuron and TLDR; studying agentic patterns via Matt Pocock and Jack Herrington.
+
+writing:
+  title: Build logs & decisions
+  information: How the apps above were built, what broke, and why the design ended up the way it did.
+  count: 3
+
+contact:
+  label: Contact
+  heading: Let's build an agent ==you can trust.==
+  aboutLink: { text: More about me, href: /about }

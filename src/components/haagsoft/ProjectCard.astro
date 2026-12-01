@@ -1,10 +1,10 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { getPermalink } from '~/utils/permalinks';
-import type { Project } from '~/data/projects';
+import type { ProjectView } from '~/utils/content';
 
 export interface Props {
-  project: Project;
+  project: ProjectView;
 }
 
 const { project } = Astro.props;

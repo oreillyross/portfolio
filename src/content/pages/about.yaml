@@ -1,0 +1,60 @@
+# About page copy. Inline markup: **bold**, *accent word*, ==accent colour==, `mono accent`, [text](/link).
+title: About
+description: 'Devguy is a trust engineer and the one person behind Haagsoft: agentic AI SaaS in type-safe TypeScript, made trustworthy with evals and harness engineering.'
+
+intro:
+  label: About
+  headline:
+    - Hi, I'm Devguy.
+    - ==Haagsoft is me.==
+  text: >-
+    I'm a trust engineer: a full-stack solopreneur building agentic AI software in TypeScript. AI can now write code
+    faster than anyone can review it, so my speciality is the part that decides whether that code survives contact with
+    users: reliability, evals and the harness around the model.
+  image:
+    alt: Sunlight through a young forest
+    caption: "*haag* — Dutch for hedge, and the first half of Den Haag, where I'm based. Small things, planted deliberately, that grow."
+
+why:
+  label: Why Haagsoft
+  paragraphs:
+    - >-
+      Haagsoft is a one-person studio on purpose. Instead of one big platform, it is a hedge of small, independently
+      deployable apps — each on its own `haagsoft.xyz` subdomain — that stand alone or compound. Every one is sized to
+      ship fast and prove its value before it earns more investment.
+    - >-
+      The same approach applies to client work: write the north star, cut it to the smallest honest slice, get it live,
+      then let real usage and evals decide what comes next. If your team now generates more code than it can review, that
+      gap is the work.
+
+specialism:
+  label: What I'm good at
+  heading: Agentic software you can actually rely on.
+  items:
+    - title: Trust engineering
+      text: 'AI made writing code cheap and left review capacity where it was. I build the systems that close that gap: specs, evals and checks that establish whether output is right before a human has to read every line of it.'
+    - title: Agentic reliability
+      text: Agents that follow the north star on the hundredth run as on the first. A written goal, typed tool contracts, bounded loops, and retries and fallbacks that are designed, not bolted on.
+    - title: Evals
+      text: Fixed datasets, graded runs and regression checks that score behaviour against the north star, so a prompt or model change is a measured decision instead of a hopeful one.
+    - title: Harness engineering
+      text: The layer around the model — context assembly, tools, memory, tracing, cost control — that turns an impressive demo into a product people can depend on.
+    - title: Type-safe TypeScript, end to end
+      text: tRPC, Drizzle and Zod from the database to the tool schema the model sees, with LangChain where it earns its place. One language, fewer seams for bugs to hide in.
+
+engagement:
+  label: Working together
+  heading: Spec, slice, measure.
+  steps:
+    - step: Spec
+      text: 'A short written spec: the north star, the smallest slice worth shipping, and how we will know it works (including the evals).'
+    - step: Slice
+      text: A live URL early — usually within the first week or two — on hot-swappable infrastructure you own.
+    - step: Measure
+      text: Evals and real usage decide the next slice, and I review every change. Autonomy and complexity only arrive when something real asks for them.
+  footer: >-
+    The principles behind this, and the stack I use, are on the [home page](/#studio). How the apps were actually built
+    is in the [blog](/blog).
+
+cta:
+  heading: Got an agent that needs to be ==boringly reliable?==
