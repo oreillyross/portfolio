@@ -37,9 +37,14 @@ Node: see `.nvmrc` (24). Anything `>=22.22.3` works.
 
 ```
 src/
-  pages/index.astro          # landing page (all home-page copy lives here)
-  pages/about.astro          # about page
-  data/projects.ts           # project cards: status, copy, tags, accent, url, postSlug
+  content/pages/home.yaml    # all home-page copy
+  content/pages/about.yaml   # all about-page copy
+  content/pages/site.yaml    # email, GitHub, name, footer note (used in several places)
+  content/projects/*.md      # one file per project card; the body is the description
+  content.config.ts          # strict Zod schemas for the above (typos fail the build)
+  pages/index.astro          # landing page: layout only
+  pages/about.astro          # about page: layout only
+  utils/inline.ts            # **bold**, ==accent==, [link](/x) in content -> HTML
   data/post/*.md(x)          # blog posts
   navigation.ts              # header + footer links
   config.yaml                # site name, URL, SEO defaults, blog settings, theme mode
@@ -73,9 +78,15 @@ vendor/integration/          # AstroWind config loader (astrowind:config virtual
   under 15 KB gzipped (it's about 7.5 KB now).
 - **Semantic HTML first.** Headings are in order, lists are lists, and links are real `<a>`
   elements.
-- **Adding a project.** Add an entry to `src/data/projects.ts`. Give it a `url` when it has a
-  live subdomain (it then appears in the footer too) and a `postSlug` when there's a build
-  log.
+- **Content vs layout.** Copy lives in `src/content/**`; layout lives in `.astro` components.
+  A content change edits only `src/content/**`, no components or styles unless asked. Inline
+  markup in copy is `**bold**`, `==accent colour==`, `` `mono` ``, `*accent word*` and
+  `[text](/path)`, never raw HTML. Run `npm run build` before finishing: the schemas are
+  `.strict()`, so a misspelled field fails the build.
+- **Adding a project.** Add `src/content/projects/<name>.md` (frontmatter: `title`, `status`,
+  `accent`, `order`, `tags`, optional `url`, `postSlug`, `draft`; the body is the card
+  description). Give it a `url` when it has a live subdomain (it then appears in the footer
+  too) and a `postSlug` when there's a build log. `order: 1` renders full width.
 - **Adding a post.** Add `src/data/post/<slug>.md` with frontmatter `title`, `publishDate`,
   `excerpt`, `category`, `tags` and optionally `image` (`~/assets/images/...`). It's served
   at `/blog/<slug>`.
