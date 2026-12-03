@@ -3,15 +3,15 @@ title: Haagsoft — Trust engineering for agentic AI, in TypeScript
 
 hero:
   eyebrow: Trust engineer · The Hague, NL
-  availability: Available for one new build
+  availability: Ready to collaborate
   headline:
     - AI writes
     - the code. I
     - ==engineer trust.==
   intro: >-
-    I'm **Devguy**, a trust engineer. Haagsoft is my one-person studio. Writing code is no longer the hard part;
-    knowing it's right is. I build agentic AI products in type-safe TypeScript with a written goal, evals that measure
-    it and a harness that keeps every run pointed at it.
+    I'm **Devguy**, a trust engineer. Writing code is no longer the hard part; Knowing what to build, how to confirm it works as intended is the new hard part.
+    I have spent the past 2 years carefully studying the best practices for Agentic AI coding, and have devleoped a robust process to deliver quality software in the age 
+    of Agentic AI. I mostly build agentic AI products in TypeScript.
   primaryCta: { text: See the work, href: '#work' }
   secondaryCta: { text: "Let's talk", href: '#contact' }
 
